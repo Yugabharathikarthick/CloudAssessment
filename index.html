@@ -1,31 +1,135 @@
 <!doctype html>
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body>
-        <nav class="bg-black">
-        <ul class="flex space-x-6">
-            <li>
-                <a href="./home.html" class="text-white">home</a>
-                </li>
-                <li>
-                <a href="./about.html" class="text-white">about</a>
-                </li>
-                <li>
-                <a href="./contact.html" class="text-white">contact</a>
-                </li>
-                <li>
-                <a href="./more.html" class="text-white">more</a>
-            </li>
-        </ul>
-    </nav>
-    <footer class="bg-blue-500">
-        <h1 class="text-red-500"> 
-            this is footer
-        </h1>
-        </footer>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International Conference 2025</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Hero Section -->
+  <section id="hero" class="bg-gradient-to-r from-pink-500 via-purple-600 to-indigo-800 h-screen flex items-center justify-center text-white">
+    <div class="bg-black bg-opacity-50 p-8 rounded-lg text-center shadow-2xl">
+      <h1 class="text-5xl font-extrabold mb-6">International Conference 2025</h1>
+      <p class="text-xl mb-8">Join us for an unforgettable experience with industry leaders, innovators, and thinkers from around the world.</p>
+      <a href="#registration" class="bg-yellow-500 text-black px-8 py-4 rounded-full hover:bg-yellow-400 transition duration-300 transform hover:scale-105">Register Now</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-8 bg-gradient-to-r from-teal-400 to-blue-500 text-white">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">About the Conference</h2>
+      <p class="text-lg mb-6">The International Conference 2025 is a platform for thought leaders, innovators, and professionals to discuss the latest trends, technologies, and innovations shaping our future. Whether you're a professional or an academic, this conference offers opportunities for learning, networking, and collaboration.</p>
+      <p class="text-lg mb-6">Themes include AI, machine learning, digital transformation, sustainability, and more!</p>
+      <img src="https://images.unsplash.com/photo-1547174822-602b1931405d" alt="Conference Overview" class="w-full h-96 object-cover rounded-lg shadow-lg mt-8">
+    </div>
+  </section>
+
+  <!-- Speakers Section -->
+  <section id="speakers" class="py-20 px-8 bg-gradient-to-r from-purple-600 to-indigo-700 text-white">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">Our Esteemed Speakers</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <!-- Speaker 1 -->
+        <div class="bg-white p-6 rounded-lg shadow-2xl transform transition duration-500 hover:scale-105">
+          <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="Speaker 1" class="w-32 h-32 rounded-full mx-auto mb-4">
+          <h3 class="text-2xl font-semibold mb-2 text-gray-800">John Doe</h3>
+          <p class="text-gray-600">CEO of InnovateX | AI Expert</p>
+          <p class="text-lg mt-4">John will discuss the role of Artificial Intelligence in the future of business and how companies can leverage AI for growth.</p>
+        </div>
+        <!-- Speaker 2 -->
+        <div class="bg-white p-6 rounded-lg shadow-2xl transform transition duration-500 hover:scale-105">
+          <img src="https://randomuser.me/api/portraits/women/10.jpg" alt="Speaker 2" class="w-32 h-32 rounded-full mx-auto mb-4">
+          <h3 class="text-2xl font-semibold mb-2 text-gray-800">Jane Smith</h3>
+          <p class="text-gray-600">Founder of GreenTech | Sustainability Advocate</p>
+          <p class="text-lg mt-4">Jane will present on sustainable business practices and how companies can contribute to a greener future through innovation.</p>
+        </div>
+        <!-- Speaker 3 -->
+        <div class="bg-white p-6 rounded-lg shadow-2xl transform transition duration-500 hover:scale-105">
+          <img src="https://randomuser.me/api/portraits/men/20.jpg" alt="Speaker 3" class="w-32 h-32 rounded-full mx-auto mb-4">
+          <h3 class="text-2xl font-semibold mb-2 text-gray-800">Robert Lee</h3>
+          <p class="text-gray-600">CTO at FutureTech | Digital Transformation Leader</p>
+          <p class="text-lg mt-4">Robert will share insights into digital transformation and how businesses can adopt new technologies to stay ahead in the competitive market.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agenda Section -->
+  <section id="agenda" class="py-20 px-8 bg-gradient-to-r from-indigo-600 to-blue-500 text-white">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">Conference Agenda</h2>
+      <div class="space-y-12">
+        <!-- Agenda Item 1 -->
+        <div class="flex justify-between items-center p-4 bg-white text-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+          <div class="flex-1">
+            <h3 class="text-2xl font-semibold">Opening Remarks</h3>
+            <p class="text-lg">Welcome and Introduction to the Conference</p>
+          </div>
+          <div class="text-lg font-medium">9:00 AM - 9:30 AM</div>
+        </div>
+        <!-- Agenda Item 2 -->
+        <div class="flex justify-between items-center p-4 bg-white text-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+          <div class="flex-1">
+            <h3 class="text-2xl font-semibold">Keynote Speech: The Future of AI</h3>
+            <p class="text-lg">By John Doe, CEO of InnovateX</p>
+          </div>
+          <div class="text-lg font-medium">9:45 AM - 10:45 AM</div>
+        </div>
+        <!-- Agenda Item 3 -->
+        <div class="flex justify-between items-center p-4 bg-white text-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+          <div class="flex-1">
+            <h3 class="text-2xl font-semibold">Panel Discussion: Sustainability in Tech</h3>
+            <p class="text-lg">Featuring industry leaders and sustainability advocates.</p>
+          </div>
+          <div class="text-lg font-medium">11:00 AM - 12:00 PM</div>
+        </div>
+        <!-- Agenda Item 4 -->
+        <div class="flex justify-between items-center p-4 bg-white text-gray-800 rounded-lg shadow-xl hover:shadow-2xl transition duration-300">
+          <div class="flex-1">
+            <h3 class="text-2xl font-semibold">Networking Lunch</h3>
+            <p class="text-lg">Connect with fellow professionals and speakers.</p>
+          </div>
+          <div class="text-lg font-medium">12:00 PM - 1:00 PM</div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1602809641154-b7cde14ea7ef" alt="Conference Agenda" class="w-full h-96 object-cover rounded-lg shadow-lg mt-8">
+    </div>
+  </section>
+
+  <!-- Registration Section -->
+  <section id="registration" class="py-20 px-8 bg-gradient-to-r from-yellow-400 to-orange-500">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-8 text-white">Register for the Conference</h2>
+      <p class="text-lg mb-6 text-white">Don't miss out on the opportunity to be part of this incredible event. Register now and secure your spot!</p>
+
+      <form class="w-full max-w-lg mx-auto bg-white p-8 rounded-lg shadow-lg">
+        <input type="text" placeholder="Full Name" class="w-full p-3 mb-4 border border-gray-300 rounded-md" required>
+        <input type="email" placeholder="Email Address" class="w-full p-3 mb-4 border border-gray-300 rounded-md" required>
+        <select class="w-full p-3 mb-4 border border-gray-300 rounded-md" required>
+          <option value="">Select Ticket Type</option>
+          <option value="general">General Admission</option>
+          <option value="vip">VIP Admission</option>
+        </select>
+        <button type="submit" class="w-full bg-yellow-500 text-black py-3 rounded-md hover:bg-yellow-400 transition duration-300 transform hover:scale-105">Register Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6">
+    <div class="container mx-auto text-center">
+      <p>&copy; 2025 International Conference. All rights reserved.</p>
+      <a href="#hero" class="text-yellow-500 hover:text-yellow-400 transition duration-300">Back to Top</a>
+    </div>
+  </footer>
+
 </body>
 </html>
